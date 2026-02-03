@@ -1,0 +1,15 @@
+{
+  "name": "notes-backend-api-darshna",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "keywords": [],
+  "author": " Darshna ",
+  "license": "ISC",
+  "description": "Minimalist backend API for a notes application using Express.js.",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
